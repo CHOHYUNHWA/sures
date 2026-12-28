@@ -12,6 +12,11 @@ export const metadata: Metadata = {
     icon: '/image/square_logo.png',
     apple: '/image/square_logo.png',
   },
+  verification: {
+    other: {
+      'naver-site-verification': 'd9575a2a05a4a7798e26c510f6491c9e9ed17437',
+    },
+  },
   openGraph: {
     title: '슈어스세무회계',
     description: '세무 예약의 새로운 기준 - 24시간 온라인 예약',

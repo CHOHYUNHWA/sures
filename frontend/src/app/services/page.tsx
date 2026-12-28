@@ -1,11 +1,12 @@
-import type { Metadata } from 'next'
 import { Hero, Button, FadeIn, BottomCTA } from '@/components/ui'
+import { createMetadata } from '@/lib/seo'
 import styles from './page.module.css'
 
-export const metadata: Metadata = {
-  title: '슈어스세무회계, 당신의 필요에 확신을 더하는 파트너',
+export const metadata = createMetadata({
+  title: '법인세·종합소득세·상속증여·세무조사 업무 안내 | 슈어스세무회계',
   description: '경리 아웃소싱, 세무조사 대응, 양도·상속·증여 자문, 조세불복 대행 등 전문 세무 서비스를 제공합니다.',
-}
+  path: '/services',
+})
 
 export default function ServicesPage() {
   return (

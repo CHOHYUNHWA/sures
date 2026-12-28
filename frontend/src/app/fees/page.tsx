@@ -1,11 +1,12 @@
-import type { Metadata } from 'next';
 import { Hero, FadeIn, BottomCTA } from '@/components/ui';
+import { createMetadata } from '@/lib/seo';
 import styles from './page.module.css';
 
-export const metadata: Metadata = {
-  title: '수임료 안내 | 슈어스세무회계',
+export const metadata = createMetadata({
+  title: '세무 기장료·신고 수임료 안내 | 슈어스세무회계',
   description: '슈어스세무회계의 세무 서비스별 수임료 안내. 기장대행, 세무조사, 조세불복, 양도소득세, 상속세, 증여세 등 전문 세무 서비스를 합리적인 비용으로 제공합니다.',
-};
+  path: '/fees',
+});
 
 export default function FeesPage() {
   return (

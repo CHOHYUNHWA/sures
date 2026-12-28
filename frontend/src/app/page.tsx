@@ -1,5 +1,12 @@
 import { Hero, ValueCard, ServiceCard, ProcessStep, FadeIn, BottomCTA } from '@/components/ui'
+import { createMetadata } from '@/lib/seo'
 import styles from './page.module.css'
+
+export const metadata = createMetadata({
+  title: '천호역 세무사 슈어스세무회계 | 강동구 기장·세무조사·상속증여',
+  description: '24시간 온라인 예약으로 편리하게, 전문 세무사와 정확하게. 경리 아웃소싱, 세무조사 대응, 양도·상속·증여 자문, 조세불복 대행 서비스를 제공합니다.',
+  path: '/',
+})
 
 export default function HomePage() {
   return (

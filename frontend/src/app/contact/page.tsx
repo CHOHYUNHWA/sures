@@ -1,19 +1,20 @@
-import type { Metadata } from 'next'
 import Image from 'next/image'
 import { Hero, Button, FadeIn, BottomCTA } from '@/components/ui'
+import { createMetadata } from '@/lib/seo'
 import styles from './page.module.css'
 
-export const metadata: Metadata = {
-  title: '슈어스세무회계, 당신의 필요에 확신을 더하는 파트너',
+export const metadata = createMetadata({
+  title: '오시는 길, 천호역 6번 출구 도보 1분 | 슈어스세무회계',
   description: '서울특별시 강동구 천호대로 1024 (힐스테이트천호역젠트리스) 303호. 지하철 5호선, 8호선 천호역 6번 출구 도보 1분.',
-}
+  path: '/contact',
+})
 
 export default function ContactPage() {
   return (
     <>
       {/* Hero Section */}
       <Hero
-        title={<>귀한 발검음이 헛되지 않도록<br />전문성과 진심을 다해<br />준비하겠습니다</>}
+        title={<>귀한 발걸음이 헛되지 않도록<br />전문성과 진심을 다해<br />준비하겠습니다</>}
         backgroundImage="/image/sures_background.png"
         badge="오시는 길"
       />

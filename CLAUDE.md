@@ -66,7 +66,13 @@ sures/
 - Path Alias: `@/components/...`, `@/app/...`
 
 ### SEO
-- 각 페이지에 `metadata` export로 메타태그 설정
+- 각 페이지는 `@/lib/seo`의 `createMetadata({ title, description, path })`로 `metadata` export (title, canonical, 공유 미리보기 포함)
+- `title`은 페이지마다 고유하게 작성 (`페이지 핵심 내용 | 슈어스세무회계`)
+- 페이지를 추가하면 `src/lib/seo.ts`의 `SITE_PATHS`에도 추가 (`sitemap.xml`에 반영)
+- 주소/전화/영업시간이 바뀌면 화면과 함께 `businessJsonLd`도 수정
+- 대표 주소는 `https://surestax.com`, 네이버 소유확인 태그는 `layout.tsx`에 있으며 삭제 금지
+- 클라이언트 컴포넌트 페이지(`/consultation`)의 metadata는 해당 폴더의 `layout.tsx`에서 설정
+- SEO 작업은 `<head>`, sitemap, robots 범위로 한정하고 화면 디자인, CSS, 본문은 별도 승인 없이 변경 금지
 - Static Export로 HTML 사전 렌더링 → 검색엔진 최적화
 
 ## 개발 환경

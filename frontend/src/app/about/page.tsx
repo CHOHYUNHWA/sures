@@ -1,12 +1,13 @@
-import type { Metadata } from 'next'
 import Image from 'next/image'
 import { Hero, FadeIn, BottomCTA } from '@/components/ui'
+import { createMetadata } from '@/lib/seo'
 import styles from './page.module.css'
 
-export const metadata: Metadata = {
-  title: '슈어스세무회계, 당신의 필요에 확신을 더하는 파트너',
+export const metadata = createMetadata({
+  title: '대표 세무사 김성국 소개 | 슈어스세무회계',
   description: '대표 세무사 김성국. 국세청 출석부터 조세불복까지, 실전 세무의 압도적 경험으로 고객의 정당한 권익을 되찾아 드립니다.',
-}
+  path: '/about',
+})
 
 export default function AboutPage() {
   return (
@@ -103,7 +104,7 @@ export default function AboutPage() {
                   <strong>의견 진술</strong> : 조세심판원, 일선세무서 등 심의위원회에 직접 출석하여 논리적 구두 변론을 통해 납세자의 억울함을 대변했습니다.
                 </li>
                 <li>
-                  <strong>입체적 법리 검토</strong> : 실체법와 절차법을 아우르는 치밀한 법리 분석으로 생각지도 못한 법적 흠결을 찾아 유리한 결정을 이끌어 냈습니다.
+                  <strong>입체적 법리 검토</strong> : 실체법과 절차법을 아우르는 치밀한 법리 분석으로 생각지도 못한 법적 흠결을 찾아 유리한 결정을 이끌어 냈습니다.
                 </li>
                 <li>
                   <strong>압도적 결과</strong> : 잘못된 과세처분 취소, 납세자에게 유리한 결정을 유도하여 사소한 절차상 하자까지 놓치지 않고 납세자의 정당한 권익을 보호했습니다.
